@@ -2,7 +2,7 @@ import { Link, NavLink, Outlet } from 'react-router-dom';
 import { AdSlot } from './AdSlot';
 import { HelpPalLink } from './HelpPalLink';
 
-const POSS_JONAH_HUB_URL = 'https://poss-jonah-hub.netlify.app';
+const POSS_JONAH_HUB_URL = 'https://possjonah.com';
 
 export function Layout() {
   return (
