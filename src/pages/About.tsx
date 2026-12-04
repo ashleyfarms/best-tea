@@ -28,8 +28,7 @@ export function About() {
         </p>
         <p>
           Best Tea is free, user-driven, and positivity-only. Hunt the best
-          glass by city, cheer your favorites, and nominate spots you love —
-          no worst lists, no subscriptions.
+          glass by city, cheer your favorites, and nominate spots you love. No worst lists.
         </p>
         <p>
           See our <Link to="/privacy">Privacy Policy</Link> for how nominations,
